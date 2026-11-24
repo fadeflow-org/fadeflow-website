@@ -6,8 +6,8 @@
 
 - **Name:** FadeFlow
 - **What it does:** Builds AI products and custom AI workflow automation that reduce manual work for small and medium businesses (SMEs).
-- **Founded:** 2023
-- **Markets served:** United Arab Emirates (UAE) and India
+- **Founded:** 2026
+- **Markets served:** United Arab Emirates (UAE)
 - **Target customers:** SMEs that still run on WhatsApp, Excel and paper, including trading & distribution companies, service businesses, contractors & maintenance companies, logistics & transport companies, manpower & staffing agencies and other growing SMEs.
 - **Offerings:** (1) FadeLogistics, a product; (2) AI Workflow Automation, a custom service.
 - **AI technology:** Claude AI by Anthropic.
@@ -39,7 +39,7 @@ FadeLogistics is web-based workflow management software for transport and logist
 - **Status tracking:** Always know which jobs are pending, ongoing or done — without calling anyone. Live overview of open work; No more “where is this shipment?”; Clear ownership per job.
 - **Customers:** A full customer database — shipping lines, traders and companies — with every job card linked to each customer. Complete job history per customer; Contacts in one place, not five sheets.
 - **Suppliers:** Manage suppliers and their costs, linked directly to the jobs they work on. Supplier costs per job; See who you work with most.
-- **Agents:** Manage your logistics agents across the UAE and India. Assign them to jobs and see who is handling what. Assign agents to job cards; Workload visible at a glance.
+- **Agents:** Manage your logistics agents across the UAE. Assign them to jobs and see who is handling what. Assign agents to job cards; Workload visible at a glance.
 - **Trip & operational expenses:** Track every operational and trip expense per job card so you never lose margin on a shipment. Expenses linked to the job; Spot unprofitable jobs early.
 
 ### How it works
@@ -94,12 +94,12 @@ A quote is given once FadeFlow understands the company's needs.
 
 ## 7. Clients
 
-FadeFlow works with businesses in the UAE and India including Moving Line, Route Star, Cool Life Technical Services L.L.C and Al Rawda Technical Services, plus others that cannot be named publicly.
+FadeFlow works with businesses in the UAE including Moving Line, Route Star, Cool Life Technical Services L.L.C and Al Rawda Technical Services, plus others that cannot be named publicly.
 
 ## 8. Frequently asked questions
 
 ### What does FadeFlow do?
-FadeFlow reduces manual work for small and medium businesses in the UAE and India. We offer FadeLogistics, workflow software for transport and logistics companies, and custom AI workflow automation that handles repetitive tasks like invoicing, email filtering, WhatsApp lead qualifying and daily reports.
+FadeFlow reduces manual work for small and medium businesses in the UAE. We offer FadeLogistics, workflow software for transport and logistics companies, and custom AI workflow automation that handles repetitive tasks like invoicing, email filtering, WhatsApp lead qualifying and daily reports.
 
 ### What is FadeLogistics?
 FadeLogistics is FadeFlow’s workflow management software for transport and logistics companies. It brings job cards, status tracking, customers, suppliers, agents and trip expenses into one place. [See all features](https://fadeflow.in/fadelogistics.html).
@@ -111,13 +111,13 @@ No. We study how your team already works and build the AI automation around your
 We build our automations with Claude AI by Anthropic, configured around your business rules, templates and data.
 
 ### Where does FadeFlow work?
-FadeFlow serves small and medium businesses across the United Arab Emirates and India. Founded in 2023, our team works directly with each client.
+FadeFlow serves small and medium businesses across the United Arab Emirates. Founded in 2026, our team works directly with each client.
 
 ### How much does FadeFlow cost?
 FadeLogistics starts from AED 125 per month (AED 1,499 per company per year). Custom packages are quoted after we understand your workflow. [See pricing](https://fadeflow.in/pricing.html).
 
 ### Who is FadeLogistics for?
-Transport and logistics companies in the UAE and India that manage jobs, customers, suppliers and agents — especially teams currently running operations on Excel sheets and WhatsApp groups.
+Transport and logistics companies in the UAE that manage jobs, customers, suppliers and agents — especially teams currently running operations on Excel sheets and WhatsApp groups.
 
 ### How do I log in to FadeLogistics?
 FadeLogistics runs in your browser at [application.fadelogistics.fadeflow.in](https://application.fadelogistics.fadeflow.in/). There is nothing to install.
@@ -173,10 +173,10 @@ Prices are shown in UAE dirhams (AED). For anything else, email [sales@fadeflow.
 
 ## 10. Blog articles
 
-- [How SMEs Can Automate Invoicing with AI (Without New Software)](https://fadeflow.in/blog/ai-invoice-automation-for-smes.html) (AI Automation): How UAE and India SMEs can use AI to create invoices from job cards, timesheets and delivery notes, and chase payments, using the tools they already have.
-- [WhatsApp Lead Qualification with AI: A Practical Guide for SMEs](https://fadeflow.in/blog/whatsapp-lead-qualification-with-ai.html) (Sales): Most SME enquiries in the UAE and India arrive on WhatsApp. How AI can reply instantly, qualify leads and pass only serious buyers to your sales team.
+- [How SMEs Can Automate Invoicing with AI (Without New Software)](https://fadeflow.in/blog/ai-invoice-automation-for-smes.html) (AI Automation): How UAE SMEs can use AI to create invoices from job cards, timesheets and delivery notes, and chase payments, using the tools they already have.
+- [WhatsApp Lead Qualification with AI: A Practical Guide for SMEs](https://fadeflow.in/blog/whatsapp-lead-qualification-with-ai.html) (Sales): Most SME enquiries in the UAE arrive on WhatsApp. How AI can reply instantly, qualify leads and pass only serious buyers to your sales team.
 - [Logistics Job Cards: Why Excel Breaks and What to Use Instead](https://fadeflow.in/blog/logistics-job-cards-excel-vs-software.html) (Logistics): Running logistics jobs on Excel and WhatsApp works until it doesn't. Where spreadsheets fail, and what a job card system like FadeLogistics changes.
-- [9 Repetitive Tasks Every SME Can Automate with AI](https://fadeflow.in/blog/repetitive-tasks-smes-can-automate.html) (AI Automation): From invoices and quotations to WhatsApp enquiries and daily reports: nine everyday tasks small and medium businesses in the UAE and India can hand to AI first.
+- [9 Repetitive Tasks Every SME Can Automate with AI](https://fadeflow.in/blog/repetitive-tasks-smes-can-automate.html) (AI Automation): From invoices and quotations to WhatsApp enquiries and daily reports: nine everyday tasks small and medium businesses in the UAE can hand to AI first.
 - [AI Automation Without Replacing Your Systems: How It Works](https://fadeflow.in/blog/ai-automation-without-replacing-systems.html) (Strategy): You don't need new software to benefit from AI. How FadeFlow automates work around the email, WhatsApp, spreadsheets and apps your team already uses.
 
 ## 11. Free AI resources and time.fade
@@ -192,4 +192,4 @@ time.fade (Instagram @time.fade, https://www.instagram.com/time.fade) is FadeFlo
 ## 12. Mission and vision
 
 - **Mission:** Give SMEs back the hours lost to manual work. FadeFlow helps small and medium businesses automate repetitive work with practical software and AI, so their teams can focus on customers and growth instead of paperwork.
-- **Vision:** Every SME running on automated workflows. Automation should be within reach of every growing business in the UAE and India, not just large enterprises; it should fit the tools they already use and be priced for the size they are.
+- **Vision:** Every SME running on automated workflows. Automation should be within reach of every growing business in the UAE, not just large enterprises; it should fit the tools they already use and be priced for the size they are.

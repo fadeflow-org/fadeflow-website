@@ -1,7 +1,7 @@
 {
   "name": "FadeFlow: AI Workflow Automation for SMEs",
   "short_name": "FadeFlow",
-  "description": "AI workflow automation and FadeLogistics for SMEs in the UAE & India",
+  "description": "AI workflow automation and FadeLogistics for SMEs in the UAE",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#F5F2EA",

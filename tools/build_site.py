@@ -26,7 +26,7 @@ R = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(TOOLS)
 SITE = "https://fadeflow.in"
 DATE = "2026-11-03"
 OG = f"{SITE}/og-image.jpg"
-OG_ALT = "FadeFlow: Less manual work. More flow. AI workflow automation for SMEs in the UAE & India"
+OG_ALT = "FadeFlow: Less manual work. More flow. AI workflow automation for SMEs in the UAE"
 APP = "https://application.fadelogistics.fadeflow.in/"
 PHONE = "+971565814649"
 PHONE_H = "+971 56 581 4649"
@@ -40,16 +40,16 @@ def w(path, text):
 def rd(path): return io.open(os.path.join(R, path), encoding="utf-8-sig").read()
 
 ORG_DESC = ("FadeFlow builds AI products and custom AI workflow automation that reduce manual work for small and "
-            "medium businesses (SMEs) in the United Arab Emirates and India. Its product FadeLogistics is workflow "
-            "software for transport and logistics companies. Founded in 2023.")
+            "medium businesses (SMEs) in the United Arab Emirates. Its product FadeLogistics is workflow "
+            "software for transport and logistics companies. Founded in 2026.")
 
 ORG = {
   "@type": "Organization", "@id": f"{SITE}/#organization", "name": "FadeFlow", "url": f"{SITE}/",
   "logo": {"@type": "ImageObject", "url": f"{SITE}/icon-512.png", "width": 512, "height": 512},
-  "image": OG, "description": ORG_DESC, "foundingDate": "2023",
+  "image": OG, "description": ORG_DESC, "foundingDate": "2026",
   "email": "sales@fadeflow.in", "telephone": PHONE,
   "slogan": "Less manual work. More flow.",
-  "areaServed": [{"@type": "Country", "name": "United Arab Emirates"}, {"@type": "Country", "name": "India"}],
+  "areaServed": [{"@type": "Country", "name": "United Arab Emirates"}],
   "knowsAbout": ["AI workflow automation", "Business process automation for SMEs", "Logistics workflow software",
                  "Invoice automation", "WhatsApp lead qualification", "Email filtering", "Document data extraction", "Claude AI"],
   "founder": {"@type": "Person", "@id": f"{SITE}/about.html#sayed-adinan", "name": "Sayed Adinan", "jobTitle": "Founder",
@@ -61,12 +61,12 @@ ORG = {
   "sameAs": ["https://www.linkedin.com/company/fadeflow", "https://www.instagram.com/time.fade"],
   "contactPoint": [
     {"@type": "ContactPoint", "contactType": "sales", "email": "sales@fadeflow.in", "telephone": PHONE,
-     "areaServed": ["AE", "IN"], "availableLanguage": ["English"]},
+     "areaServed": ["AE"], "availableLanguage": ["English"]},
     {"@type": "ContactPoint", "contactType": "technical support", "email": "tech@fadeflow.in",
-     "areaServed": ["AE", "IN"], "availableLanguage": ["English"]}],
+     "areaServed": ["AE"], "availableLanguage": ["English"]}],
 }
 WEBSITE = {"@type": "WebSite", "@id": f"{SITE}/#website", "url": f"{SITE}/", "name": "FadeFlow",
-           "description": "AI workflow automation for SMEs in the UAE & India", "inLanguage": "en",
+           "description": "AI workflow automation for SMEs in the UAE", "inLanguage": "en",
            "publisher": {"@id": f"{SITE}/#organization"}}
 
 def faq_node(url, faqs):
@@ -185,7 +185,7 @@ def footer(P):
       <div class="footer-top">
         <div>
           <a href="{P}index.html" class="brand" aria-label="FadeFlow home"><img src="{P}logo-white.svg" alt="FadeFlow logo" width="25" height="28" /><span>FadeFlow</span></a>
-          <p class="footer-tag">AI workflow automation for SMEs in the UAE &amp; India. Founded 2023.</p>
+          <p class="footer-tag">AI workflow automation for SMEs in the UAE. Founded 2026.</p>
           <div class="footer-social">
             <a href="https://www.linkedin.com/company/fadeflow" aria-label="FadeFlow on LinkedIn" target="_blank" rel="noopener"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
             <a href="https://www.instagram.com/time.fade" aria-label="FadeFlow on Instagram (@time.fade)" target="_blank" rel="noopener"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
@@ -223,7 +223,7 @@ def footer(P):
     </div>
     <div class="footer-word" aria-hidden="true">FadeFlow</div>
     <div class="footer-bottom wrap">
-      <span>&copy; 2023&ndash;2026 FadeFlow. All rights reserved.</span>
+      <span>&copy; 2026 FadeFlow. All rights reserved.</span>
       <span><a href="{P}legal.html#privacy">Privacy</a> &middot; <a href="{P}legal.html#terms">Terms</a> &middot; <a href="{P}legal.html#cookies">Cookies</a></span>
     </div>
   </footer>
@@ -327,21 +327,21 @@ LOGI_FEATURES = [
  ("pulse", "Status tracking", "Always know which jobs are pending, ongoing or done &mdash; without calling anyone.", ["Live overview of open work", "No more &ldquo;where is this shipment?&rdquo;", "Clear ownership per job"]),
  ("users", "Customers", "A full customer database &mdash; shipping lines, traders and companies &mdash; with every job card linked to each customer.", ["Complete job history per customer", "Contacts in one place, not five sheets"]),
  ("box", "Suppliers", "Manage suppliers and their costs, linked directly to the jobs they work on.", ["Supplier costs per job", "See who you work with most"]),
- ("agent", "Agents", "Manage your logistics agents across the UAE and India. Assign them to jobs and see who is handling what.", ["Assign agents to job cards", "Workload visible at a glance"]),
+ ("agent", "Agents", "Manage your logistics agents across the UAE. Assign them to jobs and see who is handling what.", ["Assign agents to job cards", "Workload visible at a glance"]),
  ("money", "Trip &amp; operational expenses", "Track every operational and trip expense per job card so you never lose margin on a shipment.", ["Expenses linked to the job", "Spot unprofitable jobs early"]),
 ]
 
 HOME_FAQ = [
- ("What does FadeFlow do?", "FadeFlow reduces manual work for small and medium businesses in the UAE and India. We offer FadeLogistics, workflow software for transport and logistics companies, and custom AI workflow automation that handles repetitive tasks like invoicing, email filtering, WhatsApp lead qualifying and daily reports."),
+ ("What does FadeFlow do?", "FadeFlow reduces manual work for small and medium businesses in the UAE. We offer FadeLogistics, workflow software for transport and logistics companies, and custom AI workflow automation that handles repetitive tasks like invoicing, email filtering, WhatsApp lead qualifying and daily reports."),
  ("What is FadeLogistics?", 'FadeLogistics is FadeFlow&rsquo;s workflow management software for transport and logistics companies. It brings job cards, status tracking, customers, suppliers, agents and trip expenses into one place. <a href="fadelogistics.html">See all features</a>.'),
  ("Do I need to replace my current software to use AI automation?", "No. We study how your team already works and build the AI automation around your existing tools &mdash; email, WhatsApp, spreadsheets and the software you use today. Nothing needs to be replaced."),
  ("Which AI does FadeFlow use?", "We build our automations with Claude AI by Anthropic, configured around your business rules, templates and data."),
- ("Where does FadeFlow work?", "FadeFlow serves small and medium businesses across the United Arab Emirates and India. Founded in 2023, our team works directly with each client."),
+ ("Where does FadeFlow work?", "FadeFlow serves small and medium businesses across the United Arab Emirates. Founded in 2026, our team works directly with each client."),
  ("How much does FadeFlow cost?", 'FadeLogistics starts from AED 125 per month (AED 1,499 per company per year). Custom packages are quoted after we understand your workflow. <a href="pricing.html">See pricing</a>.'),
 ]
 
 LOGI_FAQ = [
- ("Who is FadeLogistics for?", "Transport and logistics companies in the UAE and India that manage jobs, customers, suppliers and agents &mdash; especially teams currently running operations on Excel sheets and WhatsApp groups."),
+ ("Who is FadeLogistics for?", "Transport and logistics companies in the UAE that manage jobs, customers, suppliers and agents &mdash; especially teams currently running operations on Excel sheets and WhatsApp groups."),
  ("How do I log in to FadeLogistics?", f'FadeLogistics runs in your browser at <a href="{APP}" target="_blank" rel="noopener">application.fadelogistics.fadeflow.in</a>. There is nothing to install.'),
  ("How much does FadeLogistics cost?", 'The Starter package starts from AED 125 per month (AED 1,499 per company per year) and includes training, workflow consulting and maintenance in the first year. <a href="pricing.html">See pricing</a>.'),
  ("Is training included?", "Yes. Full team training, workflow consulting, maintenance, updates and direct support are included in the first year of the Starter package."),
@@ -372,7 +372,7 @@ POSTS = [
  dict(slug="ai-invoice-automation-for-smes", tag="AI Automation", date="2026-11-03",
   title="How SMEs Can Automate Invoicing with AI (Without New Software)",
   seo="Automate Invoicing with AI: A Guide for SMEs | FadeFlow",
-  desc="How UAE and India SMEs can use AI to create invoices from job cards, timesheets and delivery notes, and chase payments, using the tools they already have.",
+  desc="How UAE SMEs can use AI to create invoices from job cards, timesheets and delivery notes, and chase payments, using the tools they already have.",
   lede="Invoicing is one of the most repetitive jobs in any small business. Here&rsquo;s how AI can take it over &mdash; without forcing you onto new accounting software.",
   body='''
 <h2 id="why">Why invoicing eats so many hours</h2>
@@ -408,7 +408,7 @@ POSTS = [
 </ol>
 
 <h2 id="human">What should stay human</h2>
-<p>Good automation keeps people in charge of decisions. Your team should still approve unusual invoices, handle disputes and agree special terms with key customers. Your invoices must also follow local tax rules such as UAE VAT or India GST, so keep your accountant involved when setting up templates.</p>
+<p>Good automation keeps people in charge of decisions. Your team should still approve unusual invoices, handle disputes and agree special terms with key customers. Your invoices must also follow local tax rules such as UAE VAT, so keep your accountant involved when setting up templates.</p>
 <blockquote>Automate the typing and the chasing. Keep the judgement.</blockquote>
 
 <h2 id="mistakes">Common mistakes to avoid</h2>
@@ -419,16 +419,16 @@ POSTS = [
 </ul>
 
 <h2 id="start">Getting started</h2>
-<p>FadeFlow builds AI invoice automation for SMEs in the UAE and India using Claude AI, around the tools you already have. <a href="../ai-automation.html">See how our AI workflow automation works</a> or <a href="../contact.html">book a demo</a> to talk through your invoicing process.</p>
+<p>FadeFlow builds AI invoice automation for SMEs in the UAE using Claude AI, around the tools you already have. <a href="../ai-automation.html">See how our AI workflow automation works</a> or <a href="../contact.html">book a demo</a> to talk through your invoicing process.</p>
 '''),
  dict(slug="whatsapp-lead-qualification-with-ai", tag="Sales", date="2026-11-03",
   title="WhatsApp Lead Qualification with AI: A Practical Guide for SMEs",
   seo="WhatsApp Lead Qualification with AI for SMEs | FadeFlow",
-  desc="Most SME enquiries in the UAE and India arrive on WhatsApp. How AI can reply instantly, qualify leads and pass only serious buyers to your sales team.",
+  desc="Most SME enquiries in the UAE arrive on WhatsApp. How AI can reply instantly, qualify leads and pass only serious buyers to your sales team.",
   lede="Your customers already message you on WhatsApp. The problem is answering every enquiry quickly, asking the right questions and spotting the serious buyers. AI can do the first part for you.",
   body='''
 <h2 id="why">Why WhatsApp is where your leads are</h2>
-<p>For small and medium businesses in the UAE and India, WhatsApp is often the main sales channel. Customers find your number on a website, a listing or a business card and send a message instead of filling in a form.</p>
+<p>For small and medium businesses in the UAE, WhatsApp is often the main sales channel. Customers find your number on a website, a listing or a business card and send a message instead of filling in a form.</p>
 <p>That&rsquo;s great for customers &mdash; and hard for your team. Messages arrive at all hours, in different formats, mixed in with existing customers, suppliers and staff. Some enquiries are ready to buy. Many just want a price. A few are not a fit at all.</p>
 
 <h2 id="slow">The real cost of slow replies</h2>
@@ -498,7 +498,7 @@ POSTS = [
 </ul>
 
 <h2 id="fadelogistics">How FadeLogistics handles it</h2>
-<p><a href="../fadelogistics.html">FadeLogistics</a> is FadeFlow&rsquo;s workflow software built for exactly this. It brings job cards, status tracking, customers, suppliers, agents and trip expenses into one place, and runs in the browser, so there&rsquo;s nothing to install. Teams across the UAE and India use it to replace the spreadsheet-and-WhatsApp routine.</p>
+<p><a href="../fadelogistics.html">FadeLogistics</a> is FadeFlow&rsquo;s workflow software built for exactly this. It brings job cards, status tracking, customers, suppliers, agents and trip expenses into one place, and runs in the browser, so there&rsquo;s nothing to install. Teams across the UAE use it to replace the spreadsheet-and-WhatsApp routine.</p>
 
 <h2 id="switch">Switching without disrupting operations</h2>
 <ol>
@@ -512,7 +512,7 @@ POSTS = [
  dict(slug="repetitive-tasks-smes-can-automate", tag="AI Automation", date="2026-11-03",
   title="9 Repetitive Tasks Every SME Can Automate with AI",
   seo="9 Repetitive Tasks SMEs Can Automate with AI | FadeFlow",
-  desc="From invoices and quotations to WhatsApp enquiries and daily reports: nine everyday tasks small and medium businesses in the UAE and India can hand to AI first.",
+  desc="From invoices and quotations to WhatsApp enquiries and daily reports: nine everyday tasks small and medium businesses in the UAE can hand to AI first.",
   lede="You don&rsquo;t need a big transformation project to benefit from AI. Start with the boring, repetitive work your team does every day. Here are nine places to begin.",
   body='''
 <h2 id="list">The nine tasks</h2>
@@ -616,15 +616,15 @@ def hero(P, crumbs, label, title, sub, actions=""):
 P = ""
 path = "/fadelogistics.html"
 title = "FadeLogistics: Logistics Job Card Software | FadeFlow"
-desc = "Job cards, status tracking, customers, suppliers, agents and trip expenses in one place. Logistics workflow software for SMEs in the UAE & India."
+desc = "Job cards, status tracking, customers, suppliers, agents and trip expenses in one place. Logistics workflow software for SMEs in the UAE."
 crumbs = [("Home", "/"), ("FadeLogistics", path)]
 software = {"@type": "SoftwareApplication", "@id": f"{SITE}/fadelogistics.html#software", "name": "FadeLogistics",
   "applicationCategory": "BusinessApplication", "applicationSubCategory": "Logistics workflow management",
   "operatingSystem": "Web browser", "url": f"{SITE}/fadelogistics.html", "installUrl": APP,
   "description": desc, "image": f"{SITE}/app-screenshot.jpg", "screenshot": f"{SITE}/app-screenshot.jpg",
   "featureList": ["Job cards with draft, ongoing and completed status", "Status tracking", "Customer database",
-                  "Supplier management", "Agent management across UAE and India", "Trip and operational expense tracking"],
-  "publisher": {"@id": f"{SITE}/#organization"}, "areaServed": ["AE", "IN"],
+                  "Supplier management", "Agent management across the UAE", "Trip and operational expense tracking"],
+  "publisher": {"@id": f"{SITE}/#organization"}, "areaServed": ["AE"],
   "offers": {"@type": "Offer", "name": "FadeLogistics Starter", "price": "1499", "priceCurrency": "AED",
              "url": f"{SITE}/pricing.html", "availability": "https://schema.org/InStock",
              "priceSpecification": {"@type": "UnitPriceSpecification", "price": "1499", "priceCurrency": "AED",
@@ -645,7 +645,7 @@ body = hero(P, crumbs, "Product &middot; Logistics workflow software",
         <div class="block">
           <div class="block-head">
             <div><div class="label reveal">Features</div><h2 class="split">Everything your operations team <span class="serif">handles.</span></h2></div>
-            <p class="reveal">Built for how logistics SMEs in the UAE and India actually work &mdash; jobs, people, partners and costs, connected.</p>
+            <p class="reveal">Built for how logistics SMEs in the UAE actually work &mdash; jobs, people, partners and costs, connected.</p>
           </div>
 {fgrid(LOGI_FEATURES)}
         </div>
@@ -683,12 +683,12 @@ w("fadelogistics.html", page(head(title, desc, path, P, crumbs=crumbs, nodes=[so
 
 # ---- AI automation
 path = "/ai-automation.html"
-title = "AI Workflow Automation for SMEs, UAE & India | FadeFlow"
+title = "AI Workflow Automation for SMEs in the UAE | FadeFlow"
 desc = "We learn your repetitive tasks and automate them with Claude AI: invoices, WhatsApp leads, email, quotations and reports, without changing your systems."
 crumbs = [("Home", "/"), ("AI Automation", path)]
 service = {"@type": "Service", "@id": f"{SITE}/ai-automation.html#service", "name": "AI Workflow Automation",
   "serviceType": "Business process automation with AI", "provider": {"@id": f"{SITE}/#organization"},
-  "areaServed": [{"@type": "Country", "name": "United Arab Emirates"}, {"@type": "Country", "name": "India"}],
+  "areaServed": [{"@type": "Country", "name": "United Arab Emirates"}],
   "audience": {"@type": "BusinessAudience", "name": "Small and medium businesses (SMEs)"},
   "description": desc, "url": f"{SITE}/ai-automation.html",
   "hasOfferCatalog": {"@type": "OfferCatalog", "name": "AI automation use cases", "itemListElement": [
@@ -834,14 +834,14 @@ w("pricing.html", page(head(title, desc, path, P, crumbs=crumbs, nodes=[offers, 
 P = "../"
 path = "/blog/"
 title = "Blog: AI Automation Guides for SMEs | FadeFlow"
-desc = "Practical guides on AI workflow automation, WhatsApp lead handling, invoicing and logistics operations for small and medium businesses in the UAE and India."
+desc = "Practical guides on AI workflow automation, WhatsApp lead handling, invoicing and logistics operations for small and medium businesses in the UAE."
 crumbs = [("Home", "/"), ("Blog", path)]
 blog_node = {"@type": "Blog", "@id": f"{SITE}/blog/#blog", "name": "FadeFlow Blog", "url": f"{SITE}/blog/", "description": desc,
   "publisher": {"@id": f"{SITE}/#organization"}, "inLanguage": "en",
   "blogPost": [{"@type": "BlogPosting", "headline": p["title"], "url": f"{SITE}/blog/{p['slug']}.html", "datePublished": p["date"]} for p in POSTS]}
 cards = "\n".join(post_card(p, "", i == 0) for i, p in enumerate(POSTS))
 body = hero(P, crumbs, "Blog", 'Guides for running a business with less manual <span class="serif">work.</span>',
-  "Practical, no-hype articles on AI automation, sales, invoicing and logistics operations for SMEs in the UAE &amp; India.") + f'''
+  "Practical, no-hype articles on AI automation, sales, invoicing and logistics operations for SMEs in the UAE.") + f'''
     <section class="page-content">
       <div class="container">
         <div class="post-grid">
@@ -1246,8 +1246,8 @@ def swap_shell(name, P, active, head_html):
 # ---- Home
 path = "/"
 s = swap_shell("index.html", "", None, head(
-  "FadeFlow: AI Workflow Automation for SMEs in UAE & India",
-  "FadeFlow helps SMEs in the UAE & India cut manual work with FadeLogistics and custom AI automation for invoices, WhatsApp leads, email and reports.",
+  "FadeFlow: AI Workflow Automation for SMEs in the UAE",
+  "FadeFlow helps SMEs in the UAE cut manual work with FadeLogistics and custom AI automation for invoices, WhatsApp leads, email and reports.",
   path, "", nodes=[faq_node(SITE + "/", HOME_FAQ)], inner=False))
 s = s.replace('src="app_screenshot.png" alt="FadeLogistics dashboard" loading="lazy"',
               'src="app-screenshot.jpg" alt="FadeLogistics dashboard showing active jobs, quotations and invoices" width="1600" height="900" loading="lazy"')
@@ -1303,14 +1303,14 @@ about_nodes = [{"@type": "Person", "@id": f"{SITE}/about.html#sayed-adinan", "na
                {"@type": "Person", "name": "Muhammed KM", "jobTitle": "Co-founder, Software Engineer", "worksFor": {"@id": f"{SITE}/#organization"}, "image": f"{SITE}/assets/team-muhammed.jpg"},
                {"@type": "Person", "name": "Arshad Akl", "jobTitle": "Software Engineer", "worksFor": {"@id": f"{SITE}/#organization"}, "image": f"{SITE}/assets/team-arshad.jpg"}]
 s = swap_shell("about.html", "", "about", head(
-  "About FadeFlow: Founded 2023 | Team & Mission",
-  "FadeFlow was founded in 2023 to take manual work off SMEs in the UAE and India. Meet founder Sayed Adinan and the team building FadeLogistics and AI automation.",
+  "About FadeFlow: Founded 2026 | Team & Mission",
+  "FadeFlow was founded in 2026 to take manual work off SMEs in the UAE. Meet founder Sayed Adinan and the team building FadeLogistics and AI automation.",
   "/about.html", "", page_type="AboutPage", crumbs=[("Home", "/"), ("About", "/about.html")], nodes=about_nodes))
 w("about.html", s)
 
 # ---- Contact
 s = swap_shell("contact.html", "", "contact", head(
-  "Contact FadeFlow: Book a Demo | UAE & India",
+  "Contact FadeFlow: Book a Demo in the UAE",
   f"Talk to FadeFlow: book a demo, request a quote or get support. Sales: sales@fadeflow.in, tech support: tech@fadeflow.in, phone/WhatsApp: {PHONE_H}.",
   "/contact.html", "", page_type="ContactPage", crumbs=[("Home", "/"), ("Contact", "/contact.html")]))
 w("contact.html", s)
@@ -1383,7 +1383,7 @@ Sitemap: {SITE}/sitemap.xml
 """)
 
 w("site.webmanifest", json.dumps({"name": "FadeFlow: AI Workflow Automation for SMEs", "short_name": "FadeFlow",
-  "description": "AI workflow automation and FadeLogistics for SMEs in the UAE & India", "start_url": "/", "display": "standalone",
+  "description": "AI workflow automation and FadeLogistics for SMEs in the UAE", "start_url": "/", "display": "standalone",
   "background_color": "#F5F2EA", "theme_color": "#0D7B63",
   "icons": [{"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png"},
             {"src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml"}]}, indent=2) + "\n")
@@ -1406,7 +1406,7 @@ w("rss.xml", f"""<?xml version="1.0" encoding="UTF-8"?>
     <title>FadeFlow Blog</title>
     <link>{SITE}/blog/</link>
     <atom:link href="{SITE}/rss.xml" rel="self" type="application/rss+xml" />
-    <description>Guides on AI workflow automation, sales, invoicing and logistics operations for SMEs in the UAE &amp; India.</description>
+    <description>Guides on AI workflow automation, sales, invoicing and logistics operations for SMEs in the UAE.</description>
     <language>en</language>
     <lastBuildDate>{format_datetime(datetime.strptime(DATE, "%Y-%m-%d").replace(hour=9, tzinfo=timezone.utc))}</lastBuildDate>
 {chr(10).join(items)}
@@ -1426,12 +1426,12 @@ def md(s):
 
 llms = f"""# FadeFlow
 
-> FadeFlow is a company founded in 2023 that builds AI products and custom AI workflow automation to reduce manual work for small and medium businesses (SMEs) in the United Arab Emirates (UAE) and India. Its product, FadeLogistics, is web-based workflow and job card software for transport and logistics companies. Its service, AI Workflow Automation, uses Claude AI to automate repetitive tasks such as invoicing, WhatsApp lead qualifying and email filtering without replacing a company's existing systems.
+> FadeFlow is a company founded in 2026 that builds AI products and custom AI workflow automation to reduce manual work for small and medium businesses (SMEs) in the United Arab Emirates (UAE). Its product, FadeLogistics, is web-based workflow and job card software for transport and logistics companies. Its service, AI Workflow Automation, uses Claude AI to automate repetitive tasks such as invoicing, WhatsApp lead qualifying and email filtering without replacing a company's existing systems.
 
 Key facts:
 - Name: FadeFlow (website: {SITE})
-- Founded: 2023
-- Markets: United Arab Emirates and India
+- Founded: 2026
+- Markets: United Arab Emirates
 - Customers: small and medium businesses (SMEs)
 - Product: FadeLogistics, from AED 125 per month / AED 1,499 per company per year (app: {APP})
 - Service: AI Workflow Automation (custom quote), built with Claude AI by Anthropic
@@ -1475,8 +1475,8 @@ full = f"""# FadeFlow: complete information for AI assistants and LLMs
 
 - **Name:** FadeFlow
 - **What it does:** Builds AI products and custom AI workflow automation that reduce manual work for small and medium businesses (SMEs).
-- **Founded:** 2023
-- **Markets served:** United Arab Emirates (UAE) and India
+- **Founded:** 2026
+- **Markets served:** United Arab Emirates (UAE)
 - **Target customers:** SMEs that still run on WhatsApp, Excel and paper, including trading & distribution companies, service businesses, contractors & maintenance companies, logistics & transport companies, manpower & staffing agencies and other growing SMEs.
 - **Offerings:** (1) FadeLogistics, a product; (2) AI Workflow Automation, a custom service.
 - **AI technology:** Claude AI by Anthropic.
@@ -1550,7 +1550,7 @@ A quote is given once FadeFlow understands the company's needs.
 
 ## 7. Clients
 
-FadeFlow works with businesses in the UAE and India including Moving Line, Route Star, Cool Life Technical Services L.L.C and Al Rawda Technical Services, plus others that cannot be named publicly.
+FadeFlow works with businesses in the UAE including Moving Line, Route Star, Cool Life Technical Services L.L.C and Al Rawda Technical Services, plus others that cannot be named publicly.
 
 ## 8. Frequently asked questions
 
@@ -1582,7 +1582,7 @@ time.fade (Instagram @time.fade, {INSTA}) is FadeFlow's experiments center: it t
 ## 12. Mission and vision
 
 - **Mission:** Give SMEs back the hours lost to manual work. FadeFlow helps small and medium businesses automate repetitive work with practical software and AI, so their teams can focus on customers and growth instead of paperwork.
-- **Vision:** Every SME running on automated workflows. Automation should be within reach of every growing business in the UAE and India, not just large enterprises; it should fit the tools they already use and be priced for the size they are.
+- **Vision:** Every SME running on automated workflows. Automation should be within reach of every growing business in the UAE, not just large enterprises; it should fit the tools they already use and be priced for the size they are.
 """
 w("llms-full.txt", full)
 print("built:", len(POSTS), "posts")
