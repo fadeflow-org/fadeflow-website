@@ -348,6 +348,123 @@
       </div>
     </section>
 
+    <!-- ===== PRICING (site-plan 3.5) ===== -->
+    <section class="h-section" id="pricing">
+      <div class="wrap">
+        <h2 class="h-h2">Simple prices. No surprises.</h2>
+        <div class="price-table-wrap">
+          <table class="price-table">
+            <caption class="sr-only">FadeFlow prices: Free Workflow Review, FadeLogistics and Custom AI automation</caption>
+            <thead>
+              <tr>
+                <td></td>
+                <th scope="col">Free Workflow Review</th>
+                <th scope="col" class="pt-feature"><span class="pt-badge">Founding offer</span>FadeLogistics</th>
+                <th scope="col">Custom AI automation</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Best for</th>
+                <td data-label="Best for">Anyone</td>
+                <td data-label="Best for" class="pt-feature">Logistics teams without software</td>
+                <td data-label="Best for">Companies that already have software</td>
+              </tr>
+              <tr class="pt-price">
+                <th scope="row">Price</th>
+                <td data-label="Price"><strong>Free</strong></td>
+                <td data-label="Price" class="pt-feature"><strong>AED 2,500</strong> <span>first year</span></td>
+                <td data-label="Price"><strong>Fixed quote</strong> <span>after the review</span></td>
+              </tr>
+              <tr>
+                <th scope="row">What you get</th>
+                <td data-label="What you get">30–45 min call + one-page summary within 48 hours</td>
+                <td data-label="What you get" class="pt-feature">Every job and its costs in one place</td>
+                <td data-label="What you get">Automation for your repeated work</td>
+              </tr>
+              <tr>
+                <th scope="row">Good to know</th>
+                <td data-label="Good to know">Start here</td>
+                <td data-label="Good to know" class="pt-feature">Founding offer: first 10 clients</td>
+                <td data-label="Good to know">You know the price before we start</td>
+              </tr>
+              <tr class="pt-actions">
+                <th scope="row"><span class="sr-only">Next step</span></th>
+                <td><a href="https://calendly.com/adinansayed/free-workflow-review" class="btn btn-green" target="_blank" rel="noopener">Book free review</a></td>
+                <td class="pt-feature"><a href="https://wa.me/971565814649?text=Hi%20Adinan%2C%20I%27d%20like%20to%20know%20about%20FadeLogistics" class="btn btn-green" target="_blank" rel="noopener">Ask about FadeLogistics</a></td>
+                <td><a href="https://calendly.com/adinansayed/free-workflow-review" class="btn btn-line" target="_blank" rel="noopener">Book free review</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <!-- phone version of the same table -->
+        <div class="price-cards" aria-hidden="true">
+          <div class="price-card">
+            <h3>Free Workflow Review</h3>
+            <p class="pc-price">Free</p>
+            <dl><dt>Best for</dt><dd>Anyone</dd><dt>What you get</dt><dd>30–45 min call + one-page summary within 48 hours</dd><dt>Good to know</dt><dd>Start here</dd></dl>
+            <a href="https://calendly.com/adinansayed/free-workflow-review" class="btn btn-green" target="_blank" rel="noopener" tabindex="-1">Book free review</a>
+          </div>
+          <div class="price-card pt-feature">
+            <span class="pt-badge">Founding offer</span>
+            <h3>FadeLogistics</h3>
+            <p class="pc-price">AED 2,500 <span>first year</span></p>
+            <dl><dt>Best for</dt><dd>Logistics teams without software</dd><dt>What you get</dt><dd>Every job and its costs in one place</dd><dt>Good to know</dt><dd>Founding offer: first 10 clients</dd></dl>
+            <a href="https://wa.me/971565814649?text=Hi%20Adinan%2C%20I%27d%20like%20to%20know%20about%20FadeLogistics" class="btn btn-green" target="_blank" rel="noopener" tabindex="-1">Ask about FadeLogistics</a>
+          </div>
+          <div class="price-card">
+            <h3>Custom AI automation</h3>
+            <p class="pc-price">Fixed quote <span>after the review</span></p>
+            <dl><dt>Best for</dt><dd>Companies that already have software</dd><dt>What you get</dt><dd>Automation for your repeated work</dd><dt>Good to know</dt><dd>You know the price before we start</dd></dl>
+            <a href="https://calendly.com/adinansayed/free-workflow-review" class="btn btn-line" target="_blank" rel="noopener" tabindex="-1">Book free review</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CALCULATOR (site-plan 3.6 / 5) ===== -->
+    <section class="h-section h-section-tint" id="calculator">
+      <div class="wrap calc-grid">
+        <div>
+          <h2 class="h-h2">How much time goes on manual work?</h2>
+          <p class="h-lead">Move the sliders. See your number.</p>
+          <form class="calc" onsubmit="return false" aria-label="Manual work time calculator">
+            <label class="calc-row"><span>People doing office work</span><output id="calc-pv" for="calc-p">3</output>
+              <input id="calc-p" type="range" min="1" max="20" value="3" /></label>
+            <label class="calc-row"><span>Hours each, per day</span><output id="calc-hv" for="calc-h">2</output>
+              <input id="calc-h" type="range" min="0.5" max="6" step="0.5" value="2" /></label>
+            <label class="calc-row"><span>Working days per month</span><output id="calc-dv" for="calc-d">26</output>
+              <input id="calc-d" type="range" min="22" max="30" value="26" /></label>
+            <label class="calc-row calc-salary"><span>Average monthly salary (AED, optional)</span>
+              <input id="calc-s" type="number" min="0" inputmode="numeric" placeholder="e.g. 4000" /></label>
+          </form>
+        </div>
+        <div class="calc-result" aria-live="polite">
+          <p class="calc-k">Your team spends about</p>
+          <p class="calc-big"><strong id="calc-hrs">156</strong> hours</p>
+          <p class="calc-k">a month on manual work</p>
+          <p class="calc-cost" id="calc-cost" hidden>That’s about <strong id="calc-aed"></strong> a month in salary time.</p>
+          <p class="calc-note">This is an estimate based on your numbers, not a promise.</p>
+          <a href="https://calendly.com/adinansayed/free-workflow-review" class="btn btn-green" target="_blank" rel="noopener">Book a free review to see what can be automated</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS (site-plan 3.7) ===== -->
+    <section class="h-section" id="how">
+      <div class="wrap">
+        <h2 class="h-h2">Three simple steps</h2>
+        <ol class="steps3">
+          <li><span class="s3-n">1</span><h3>Free call</h3><p>30–45 minutes. Tell us how your day works.</p></li>
+          <li><span class="s3-n">2</span><h3>Your plan in 48 hours</h3><p>A one-page summary of what to fix first.</p></li>
+          <li><span class="s3-n">3</span><h3>We set it up</h3><p>You start saving time.</p></li>
+        </ol>
+        <div class="h-actions steps3-cta">
+          <a href="https://calendly.com/adinansayed/free-workflow-review" class="btn btn-green" target="_blank" rel="noopener">Book a free review</a>
+        </div>
+      </div>
+    </section>
+
     <!-- ===== AI USE CASES ===== -->
     <section class="section" id="ai" style="padding-top:40px;">
       <div class="wrap">
@@ -571,5 +688,22 @@
   </footer>
 
   <script src="app.js"></script>
+  <script>
+    /* manual-work calculator (site-plan.md §5): an estimate only, never a promise */
+    (function () {
+      var $ = function (id) { return document.getElementById(id); };
+      if (!$("calc-p")) return;
+      function calc() {
+        var p = +$("calc-p").value, h = +$("calc-h").value, d = +$("calc-d").value, s = +$("calc-s").value || 0;
+        $("calc-pv").textContent = p; $("calc-hv").textContent = h; $("calc-dv").textContent = d;
+        var hrs = Math.round(p * h * d);
+        $("calc-hrs").textContent = hrs.toLocaleString("en-AE");
+        $("calc-cost").hidden = !s;
+        if (s) $("calc-aed").textContent = "AED " + Math.round(hrs * s / (d * 8)).toLocaleString("en-AE");
+      }
+      ["calc-p", "calc-h", "calc-d", "calc-s"].forEach(function (id) { $(id).addEventListener("input", calc); });
+      calc();
+    })();
+  </script>
 </body>
 </html>
