@@ -812,3 +812,69 @@ ul, ol { list-style: none; }
 }
 
 @media (max-width: 560px) { .h-special { flex-wrap: nowrap; white-space: normal; border-radius: var(--r-md); line-height: 1.35; } }
+
+/* =============================================
+   Revision 3 (2026-11-29): hero line, 3D before/after scene, dotted + yellow backgrounds
+   ============================================= */
+.h-h1-sub { margin: -8px 0 14px; font-size: 24px; font-weight: 800; letter-spacing: -0.02em; color: var(--green); }
+
+/* backgrounds: never plain */
+.h-hero, .h-section { position: relative; isolation: isolate; }
+.h-hero::before { content: ""; position: absolute; inset: 0; z-index: -2;
+  background: radial-gradient(560px 380px at 88% 18%, rgba(255,197,51,.28), transparent 70%),
+              radial-gradient(520px 360px at 2% 92%, rgba(13,123,99,.10), transparent 70%); }
+.h-hero::after, .h-section::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background-image: radial-gradient(rgba(33,33,30,.16) 1.1px, transparent 1.4px); background-size: 22px 22px;
+  -webkit-mask-image: radial-gradient(ellipse at 70% 30%, #000 0%, rgba(0,0,0,.35) 45%, transparent 75%);
+          mask-image: radial-gradient(ellipse at 70% 30%, #000 0%, rgba(0,0,0,.35) 45%, transparent 75%); }
+.h-section:nth-of-type(even)::after { -webkit-mask-image: radial-gradient(ellipse at 15% 80%, #000 0%, rgba(0,0,0,.3) 40%, transparent 72%);
+          mask-image: radial-gradient(ellipse at 15% 80%, #000 0%, rgba(0,0,0,.3) 40%, transparent 72%); }
+.h-section::before { content: ""; position: absolute; z-index: -2; width: 420px; height: 420px; border-radius: 50%; right: -120px; top: -140px;
+  background: radial-gradient(closest-side, rgba(255,197,51,.18), transparent); pointer-events: none; }
+.h-section:nth-of-type(even)::before { right: auto; left: -140px; top: auto; bottom: -160px; }
+.h-section-tint::after { background-image: radial-gradient(rgba(13,123,99,.22) 1.1px, transparent 1.4px); }
+
+/* problem icons with a small 3D feel */
+.pain-ico { background: linear-gradient(150deg, #FFFFFF 0%, var(--green-soft) 60%, var(--green-line) 100%);
+  box-shadow: inset 0 -4px 0 rgba(13,123,99,.16), 0 10px 18px -10px rgba(13,123,99,.55); transform: rotate(-6deg); }
+.pain:nth-child(3n+2) .pain-ico { background: linear-gradient(150deg, #FFFFFF 0%, var(--yellow-soft) 60%, #FFE19A 100%); color: #8A5E00;
+  box-shadow: inset 0 -4px 0 rgba(138,94,0,.14), 0 10px 18px -10px rgba(138,94,0,.5); transform: rotate(5deg); }
+
+/* 3D before/after scene */
+.scene { display: grid; grid-template-columns: 1fr auto 1.1fr; gap: 10px; align-items: center; margin: 0; perspective: 1400px; }
+.sc-before, .sc-after { position: relative; transform-style: preserve-3d; }
+.sc-before { height: 430px; }
+.sc-card { background: #fff; border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 30px 50px -28px rgba(33,33,30,.45), 0 2px 0 rgba(33,33,30,.04); overflow: hidden; font-size: 12px; }
+.sc-chat { position: absolute; left: 0; top: 0; width: 82%; transform: rotateY(16deg) rotateX(8deg) rotateZ(-4deg); animation: float1 6s ease-in-out infinite; }
+.sc-chat-h { display: flex; align-items: center; gap: 8px; padding: 9px 12px; background: #075E54; color: #fff; font-weight: 700; }
+.sc-chat-h i { width: 20px; height: 20px; border-radius: 50%; background: #25D366; }
+.sc-chat-h b { margin-left: auto; padding: 1px 7px; border-radius: 999px; background: #25D366; font-size: 10px; }
+.sc-chat p { margin: 7px 10px; padding: 6px 9px; max-width: 80%; border-radius: 10px 10px 10px 3px; background: #F1F1EC; line-height: 1.3; }
+.sc-chat p.me { margin-left: auto; border-radius: 10px 10px 3px 10px; background: #DCF8C6; }
+.sc-excel { position: absolute; right: 0; top: 196px; width: 84%; transform: rotateY(-12deg) rotateX(10deg) rotateZ(3deg) translateZ(30px); animation: float2 7s ease-in-out infinite; }
+.sc-excel-h { padding: 8px 12px; background: #1D6F42; color: #fff; font-weight: 700; font-size: 11px; }
+.sc-grid { display: grid; grid-template-columns: repeat(3, 1fr); }
+.sc-grid i { font-style: normal; height: 24px; padding: 4px 6px; border-right: 1px solid #E3E3DC; border-bottom: 1px solid #E3E3DC; white-space: nowrap; overflow: hidden; }
+.sc-grid i:nth-child(-n+3) { background: #F3F7F4; font-weight: 700; }
+.sc-grid i.bad { background: #FDECEC; color: #C0392B; font-weight: 800; }
+.sc-grid i.hl { background: var(--yellow-soft); }
+.sc-note { position: absolute; left: 2%; bottom: 34px; padding: 12px 14px; width: 150px; background: #FFE58A; color: #5A4300; font-weight: 700; font-size: 12px; line-height: 1.3;
+  box-shadow: 0 16px 24px -14px rgba(90,67,0,.6); transform: rotate(-7deg) translateZ(50px); animation: float3 5s ease-in-out infinite; }
+.sc-label { position: absolute; left: 50%; bottom: -14px; transform: translateX(-50%); white-space: nowrap; padding: 5px 12px; border-radius: 999px; background: var(--line); font-weight: 700; font-size: 13px; }
+.sc-label-on { position: static; transform: none; display: table; margin: 14px auto 0; background: var(--green); color: var(--paper); }
+.sc-arrow { font-size: 30px; font-weight: 800; color: var(--green); animation: nudge 2.4s ease-in-out infinite; }
+.sc-app { transform: rotateY(-10deg) rotateX(6deg); box-shadow: 0 40px 60px -30px rgba(13,60,45,.55); border-color: var(--green-line); font-size: 13px; }
+.sa-head { display: flex; align-items: center; gap: 6px; padding: 10px 12px; background: var(--green-soft); font-weight: 800; }
+.sa-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 10px 12px; border-top: 1px solid var(--line); font-weight: 600; }
+.sa-kpi { display: flex; align-items: center; gap: 8px; padding: 10px 12px; border-top: 1px solid var(--line); background: var(--yellow-soft); font-weight: 700; }
+@keyframes float1 { 0%,100% { translate: 0 0; } 50% { translate: 0 -6px; } }
+@keyframes float2 { 0%,100% { translate: 0 0; } 50% { translate: 0 5px; } }
+@keyframes float3 { 0%,100% { translate: 0 0; } 50% { translate: 0 -4px; } }
+@media (prefers-reduced-motion: reduce) { .sc-chat, .sc-excel, .sc-note, .sc-arrow { animation: none; } }
+@media (max-width: 560px) {
+  .scene { grid-template-columns: 1fr; }
+  .sc-before { height: 360px; }
+  .sc-arrow { justify-self: center; transform: rotate(90deg); animation: none; }
+  .h-h1-sub { font-size: 20px; }
+}
+@media (max-width: 560px) { .sc-note { left: auto; right: 0; bottom: 6px; width: 130px; } .sc-before { height: 400px; } }
