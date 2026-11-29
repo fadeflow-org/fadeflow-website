@@ -154,10 +154,10 @@ def head(title, desc, path, P, *, page_type="WebPage", crumbs=None, nodes=(), in
 </head>'''
 
 # ---------------------------------------------------------------- nav / footer / cta
-NAV_ITEMS = [("fadelogistics", "fadelogistics.html", "FadeLogistics"), ("ai", "ai-automation.html", "AI automation"),
-             ("pricing", "pricing.html", "Pricing"), ("blog", "blog/index.html", "Blog"),
-             ("resources", "resources/index.html", "Free AI tools"),
-             ("about", "about.html", "About"), ("contact", "contact.html", "Contact")]
+NAV_ITEMS = [("fadelogistics", "fadelogistics.html", "Logistics software"), ("ai", "ai-automation.html", "AI automation"),
+             ("pricing", "pricing.html", "Pricing"), ("calculator", "index.html#calculator", "Calculator"),
+             ("blog", "blog/index.html", "Guides"), ("contact", "contact.html", "Contact")]
+CALENDLY = "https://calendly.com/adinansayed/free-workflow-review"
 
 def nav(P, active=None):
     links = "\n".join(f'        <a href="{P}{h}"{" class=\"active\" aria-current=\"page\"" if k == active else ""}>{t}</a>' for k, h, t in NAV_ITEMS)
@@ -171,7 +171,7 @@ def nav(P, active=None):
       <nav class="nav-links" id="nav-links" aria-label="Main">
 {links}
       </nav>
-      <a href="{P}contact.html" class="btn btn-ink nav-cta">Book a demo <span class="arrow">&rarr;</span></a>
+      <a href="{CALENDLY}" class="btn btn-green nav-cta" target="_blank" rel="noopener">Book a free review</a>
       <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
     </div>
   </header>

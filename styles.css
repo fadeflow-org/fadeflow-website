@@ -463,6 +463,100 @@ ul, ol { list-style: none; }
 .offer-more { margin-top: 48px; }
 
 /* =============================================
+   HOME (site-plan.md): hero, used by, problem, two ways
+   Sizes: H1 52/36px · body 19px · buttons 52px+ · sections 96/64px
+   ============================================= */
+.btn-green { background: var(--green); color: var(--paper); }
+.btn-green::after { background: var(--ink); }
+.h-hero .btn, .h-section .btn { min-height: 56px; padding: 16px 28px; font-size: 1.05rem; }
+
+.h-hero { padding: 150px 0 96px; }
+.h-hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; align-items: center; }
+.h-eyebrow { display: inline-block; padding: 8px 14px; border-radius: 999px; background: var(--green-soft); color: var(--green); font-weight: 600; font-size: .95rem; margin-bottom: 22px; }
+.h-h1 { font-size: 52px; font-weight: 800; line-height: 1.08; letter-spacing: -0.035em; max-width: 13em; margin-bottom: 20px; }
+.h-lead { font-size: 19px; line-height: 1.6; color: var(--muted); max-width: 32em; margin-bottom: 32px; }
+.h-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.h-trust { display: flex; align-items: center; gap: 10px; margin-top: 24px; font-size: 1rem; font-weight: 500; }
+.h-dot { flex: 0 0 10px; height: 10px; border-radius: 50%; background: var(--yellow); }
+
+/* before / after picture */
+.ba { display: grid; grid-template-columns: 1fr auto 1.25fr; gap: 14px; align-items: center; margin: 0; }
+.ba-side { display: flex; flex-direction: column; gap: 12px; padding: 18px; border-radius: var(--r-lg); border: 1px solid var(--line); }
+.ba-side p { font-size: .95rem; font-weight: 600; text-align: center; }
+.ba-before { background: var(--paper); filter: grayscale(1); opacity: .75; }
+.ba-before p { color: var(--muted); }
+.ba-after { background: var(--card); border-color: var(--green-line); box-shadow: 0 24px 48px -28px rgba(33, 33, 30, .35); }
+.ba-tag { align-self: flex-start; font-size: .78rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: var(--line); color: var(--ink); }
+.ba-tag-on { background: var(--green); color: var(--paper); }
+.ba-chat { display: flex; flex-direction: column; gap: 6px; }
+.ba-chat i { display: block; height: 14px; width: 70%; border-radius: 8px 8px 8px 2px; background: var(--line-strong); transform: rotate(-2deg); }
+.ba-chat i.r { align-self: flex-end; width: 55%; border-radius: 8px 8px 2px 8px; transform: rotate(3deg); }
+.ba-chat i.short { width: 35%; }
+.ba-sheet { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; transform: rotate(-3deg); }
+.ba-sheet i { display: block; height: 12px; background: var(--line); border: 1px solid var(--line-strong); }
+.ba-arrow { font-size: 1.8rem; font-weight: 800; color: var(--green); }
+.ba-app { border-radius: 12px; border: 1px solid var(--line); overflow: hidden; font-size: .78rem; }
+.ba-app-head { display: flex; align-items: center; gap: 6px; padding: 8px 10px; background: var(--green-soft); font-weight: 700; }
+.ba-row { display: grid; grid-template-columns: 1fr 1fr 1.1fr; gap: 8px; align-items: center; padding: 9px 10px; border-top: 1px solid var(--line); }
+.ba-row-head { font-weight: 700; color: var(--muted); }
+.ba-row i { display: block; height: 8px; width: 80%; border-radius: 4px; background: var(--line-strong); }
+.ba-row i.s { width: 55%; background: var(--green-line); }
+.pill { justify-self: start; padding: 3px 8px; border-radius: 999px; font-weight: 700; font-size: .72rem; white-space: nowrap; }
+.pill-done { background: var(--green); color: var(--paper); }
+.pill-way { background: var(--yellow-soft); color: var(--ink); }
+.pill-new { background: var(--green-soft); color: var(--green); }
+
+/* already used by */
+.h-logos { padding: 0 0 96px; }
+.h-h2-sm { font-size: 1.1rem; font-weight: 700; color: var(--muted); margin-bottom: 20px; }
+
+/* shared section shell */
+.h-section { padding: 96px 0; }
+.h-section-tint { background: var(--green-soft); }
+.h-h2 { font-size: 40px; font-weight: 800; line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 40px; }
+.h-note { margin-top: 32px; font-size: 19px; font-weight: 600; }
+
+/* the problem */
+.pain-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.pain { padding: 28px 24px; border-radius: var(--r-lg); background: var(--card); border: 1px solid var(--line); }
+.pain-ico { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--green-soft); color: var(--green); margin-bottom: 20px; }
+.pain p { font-size: 19px; font-weight: 600; line-height: 1.4; }
+
+/* two ways we help */
+.ways { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.way { display: flex; flex-direction: column; padding: 40px; border-radius: var(--r-xl); background: var(--card); border: 1px solid var(--green-line); }
+.way h3 { font-size: 30px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
+.way-for { font-size: 19px; color: var(--muted); margin-bottom: 24px; }
+.way-for strong { color: var(--ink); }
+.way ul { display: flex; flex-direction: column; gap: 14px; margin-bottom: 32px; }
+.way li { display: flex; align-items: center; gap: 12px; font-size: 19px; font-weight: 500; }
+.tick { flex: 0 0 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--green); color: var(--paper); font-size: .85rem; font-weight: 700; }
+.way .btn { align-self: flex-start; margin-top: auto; }
+
+@media (max-width: 1080px) {
+  .h-hero-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 900px) {
+  .pain-grid { grid-template-columns: 1fr 1fr; }
+  .ways { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .h-hero { padding: 120px 0 64px; }
+  .h-h1 { font-size: 36px; }
+  .h-section { padding: 64px 0; }
+  .h-logos { padding-bottom: 64px; }
+  .h-h2 { font-size: 30px; margin-bottom: 28px; }
+  .h-actions .btn { flex: 1 1 100%; justify-content: center; }
+  .ba { grid-template-columns: minmax(0, 1fr); }
+  .ba-arrow { justify-self: center; transform: rotate(90deg); }
+  .pain-grid { grid-template-columns: 1fr; }
+  .pain { display: flex; align-items: center; gap: 16px; padding: 20px; }
+  .pain-ico { margin: 0; flex-shrink: 0; }
+  .way { padding: 28px 22px; }
+  .way .btn { align-self: stretch; justify-content: center; }
+}
+
+/* =============================================
    RESPONSIVE
    ============================================= */
 @media (max-width: 1080px) {
