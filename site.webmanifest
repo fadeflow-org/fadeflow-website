@@ -4,7 +4,7 @@
   "description": "AI workflow automation and FadeLogistics for SMEs in the UAE",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#F5F2EA",
+  "background_color": "#FCFCF8",
   "theme_color": "#0D7B63",
   "icons": [
     {

@@ -110,7 +110,7 @@ def head(title, desc, path, P, *, page_type="WebPage", crumbs=None, nodes=(), in
   <meta name="robots" content="{robots}" />
   <meta name="author" content="FadeFlow" />
   <meta name="application-name" content="FadeFlow" />
-  <meta name="theme-color" content="#F5F2EA" />
+  <meta name="theme-color" content="#FCFCF8" />
   <meta name="format-detection" content="telephone=no" />
 
   <!-- Open Graph (WhatsApp, LinkedIn, Facebook) -->
@@ -143,7 +143,9 @@ def head(title, desc, path, P, *, page_type="WebPage", crumbs=None, nodes=(), in
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&display=swap" rel="stylesheet" />
+  <!-- Footer wordmark only -->
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&text=FadeFlow&display=swap" rel="stylesheet" />
 {css}
   <!-- Structured data -->
   <script type="application/ld+json">
@@ -159,10 +161,7 @@ NAV_ITEMS = [("fadelogistics", "fadelogistics.html", "FadeLogistics"), ("ai", "a
 
 def nav(P, active=None):
     links = "\n".join(f'        <a href="{P}{h}"{" class=\"active\" aria-current=\"page\"" if k == active else ""}>{t}</a>' for k, h, t in NAV_ITEMS)
-    return f'''  <div class="scroll-progress" id="scroll-progress"></div>
-  <div class="cursor" id="cursor" aria-hidden="true"></div>
-
-  <!-- ===== NAVBAR ===== -->
+    return f'''  <!-- ===== NAVBAR ===== -->
   <header class="nav" id="navbar">
     <div class="nav-pill">
       <a href="{P}index.html" class="brand" aria-label="FadeFlow home">
@@ -233,7 +232,6 @@ def cta(P, title='Let&rsquo;s automate your <span class="serif">workflow.</span>
         sub="Tell us how your team works today &mdash; we&rsquo;ll show you what we can take off their plate."):
     return f'''  <!-- ===== FINAL CTA ===== -->
   <section class="cta" id="cta">
-    <div class="cta-spot" id="cta-spot"></div>
     <div class="wrap">
       <h2 class="split">{title}</h2>
       <p class="reveal">{sub}</p>
@@ -1081,7 +1079,6 @@ def credit(P):
 def resource_cta(P):
     return f'''  <!-- ===== FINAL CTA ===== -->
   <section class="cta" id="cta">
-    <div class="cta-spot" id="cta-spot"></div>
     <div class="wrap">
       <h2 class="split">More free AI guides on <span class="serif">@time.fade.</span></h2>
       <p class="reveal">Follow for the next experiment &mdash; and if you want AI to handle your business&rsquo;s repetitive work, FadeFlow builds it.</p>
@@ -1239,7 +1236,7 @@ w("404.html", page(head("Page not found | FadeFlow", "The page you are looking f
 def swap_shell(name, P, active, head_html):
     s = rd(name)
     s = re.sub(r"^.*?</head>", lambda m: head_html, s, count=1, flags=re.S)
-    s = re.sub(r'  <div class="scroll-progress".*?</header>\n', lambda m: nav(P, active), s, count=1, flags=re.S)
+    s = re.sub(r'  (?:<div class="scroll-progress".*?)?<!-- ===== NAVBAR ===== -->.*?</header>\n', lambda m: nav(P, active), s, count=1, flags=re.S)
     s = re.sub(r'  <!-- ===== FOOTER ===== -->.*?</footer>\n', lambda m: footer(P), s, count=1, flags=re.S)
     return s
 
@@ -1384,7 +1381,7 @@ Sitemap: {SITE}/sitemap.xml
 
 w("site.webmanifest", json.dumps({"name": "FadeFlow: AI Workflow Automation for SMEs", "short_name": "FadeFlow",
   "description": "AI workflow automation and FadeLogistics for SMEs in the UAE", "start_url": "/", "display": "standalone",
-  "background_color": "#F5F2EA", "theme_color": "#0D7B63",
+  "background_color": "#FCFCF8", "theme_color": "#0D7B63",
   "icons": [{"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png"},
             {"src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml"}]}, indent=2) + "\n")
 
