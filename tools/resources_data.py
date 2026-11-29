@@ -295,6 +295,14 @@ BOOK_CODE_GROUPS = [
     ]),
 ]
 
+# The profile photo guide is email-gated. The visitor's email is POSTed to these
+# Google Apps Scripts (sheet + email), and the email carries PHOTO_GUIDE_LINK.
+PHOTO_GUIDE_LINK = "https://timefade-profile-photo-prompts.quietkid256.chatgpt.site/"
+PHOTO_GUIDE_ENDPOINTS = [
+    "https://script.google.com/macros/s/AKfycbz114rf8cTou_wH-UpTvUqPScQOUbrpLihVZTn-Xiyxg0-K8l7FCs2YWR5r1rmi48q5_g/exec",
+    "https://script.google.com/macros/s/AKfycbxBP_cJZzULwLlbV9fYvHx6pRMO8W9vo6QYjQRpowelYu16EdqCSQcl3i77GwPHBGjmsA/exec",
+]
+
 RESOURCES = [
     dict(
         slug="profile-roast-prompt",
@@ -382,23 +390,18 @@ RESOURCES = [
         kicker="time.fade / Resources · The profile photo collection · Vol. 01",
         title="Make a profile photo with [AI].",
         sub="Upload two clear selfies. Pick a look. Copy a prompt.",
-        hero_cta=("Choose a look", "#library"),
-        hero_note="50 complete prompts · No special commands or settings",
+        hero_cta=("Get it free by email", "#get"),
+        hero_note="50 complete prompts · Free · Sent straight to your inbox",
         sections=[
-            ("steps", dict(label="01 / Start here", title="Two photos. One full prompt.", sub="A quick guide",
-                steps=[("Open ChatGPT", "Start a new chat. Choose a chat where image generation is available. Free access and limits can vary."),
-                       ("Upload two clear selfies", "Of yourself or someone who has agreed: one front-facing and one slight side angle. Use natural light, visible face, no sunglasses, strong filters, or other people in the frame. You may add a third angle if available; two are enough to try."),
-                       ("Copy one prompt", "Scroll to a look you want. Tap Copy prompt on that card, paste the complete text with your photos, and send. You need only ONE prompt per image."),
-                       ("Inspect and correct", "Check the face, hands, clothes and crop. If something is wrong, reply: “Keep everything else. Correct only [the issue]. Match my uploaded face more closely.” You can regenerate if needed."),
-                       ("Save and use it", "Use square portraits for Instagram, LinkedIn and WhatsApp DPs; a wide banner prompt for LinkedIn cover. Generated images can differ from your real appearance. Avoid presenting a fictional setting as a real event or workplace.")],
-                note="Image generation availability and usage limits depend on your account. /slash names are not built-in ChatGPT commands; the full prompts do the work.")),
-            ("photo_input", dict(label="Input guidance", title="A clear face. Natural light.",
-                text="Photo A = clear front selfie. Photo B = the same person at a slight angle. These diagrams illustrate input quality; they are not example results.")),
-            ("library", dict(label="02 / The prompt library", title="Pick your next look.",
-                sub="Each prompt below is complete. Upload your photos and copy just ONE full prompt. The shared identity instructions are already included.")),
-            ("prompt", dict(label="03 / Make an adjustment", title="Fix the result.",
-                sub="Inspect the face, hands, clothes and crop. Replace [SPECIFIC ISSUE] with what needs fixing.",
-                id="correction", heading="Correction prompt", text=PHOTO_CORRECTION_PROMPT, after="")),
+            ("gate", dict(label="Free guide", title="Get all 50 prompts [free].",
+                sub="Hey! The DP prompts and the full guide are ready. Type your email and I will send them to you directly. Free.",
+                perks=["50 complete, copy-ready looks", "The step-by-step guide", "A fix-it prompt for when something looks off"],
+                button="Send it to me", fine="Only used to send you this guide. No spam.",
+                resource="ai-profile-photo-prompts",
+                link=PHOTO_GUIDE_LINK,
+                endpoints=PHOTO_GUIDE_ENDPOINTS)),
+            ("photo_input", dict(label="What you need", title="Two clear selfies. Natural light.",
+                text="Photo A = clear front selfie. Photo B = the same person at a slight angle. That is all you need to start.")),
         ],
     ),
     dict(

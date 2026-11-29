@@ -1068,8 +1068,32 @@ def r_codes(d):
            <p class="lib-empty" id="look-empty" hidden>No codes match that search. <button type="button" class="link-u" id="look-reset-2">Reset filters</button></p>
          </div>'''
 
+def r_gate(d):
+    """Email gate: the visitor leaves an email and the Google Apps Script(s) send the full guide link."""
+    perks = "\n".join(f'              <li><span aria-hidden="true">&#10003;</span>{esc(t)}</li>' for t in d["perks"])
+    endpoints = esc(" ".join(d["endpoints"]))
+    return f'''        <div class="block" id="get">
+          <div class="gate-card reveal">
+            <div class="gate-copy">
+              <div class="label">{esc(d["label"])}</div>
+              <h2 class="gate-title">{acc(d["title"])}</h2>
+              <p class="gate-sub">{esc(d["sub"])}</p>
+              <ul class="gate-perks">
+{perks}
+              </ul>
+            </div>
+            <form class="gate-form" data-gate data-endpoints="{endpoints}" data-resource="{esc(d["resource"])}" data-link="{esc(d["link"])}" novalidate>
+              <label for="gate-email">Your email</label>
+              <input id="gate-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required />
+              <button type="submit" class="btn btn-ink gate-btn">{esc(d["button"])} <span class="arrow">&rarr;</span></button>
+              <p class="gate-msg" role="status" aria-live="polite"></p>
+              <p class="gate-fine">{esc(d["fine"])}</p>
+            </form>
+          </div>
+        </div>'''
+
 RENDER = {"story": r_story, "steps": r_steps, "prompt": r_prompt, "examples": r_examples, "faq": r_faq,
-          "bullets": r_bullets, "photo_input": r_photo_input, "library": r_library, "codes": r_codes}
+          "bullets": r_bullets, "photo_input": r_photo_input, "library": r_library, "codes": r_codes, "gate": r_gate}
 
 def credit(P):
     return f'''        <div class="res-credit reveal">
@@ -1113,7 +1137,8 @@ for r in RESOURCES:
     label, href = r["hero_cta"]
     primary = (copy_btn("prompt-text", label, " copy-btn-lg") if has_prompt
                else f'<a href="{href}" class="btn btn-ink" data-magnetic>{esc(label)} <span class="arrow">&darr;</span></a>')
-    actions = primary + '<a href="#start" class="btn btn-line" data-magnetic>See the steps <span class="arrow">&darr;</span></a>'
+    has_steps = any(k == "steps" for k, _ in r["sections"])
+    actions = primary + ('<a href="#start" class="btn btn-line" data-magnetic>See the steps <span class="arrow">&darr;</span></a>' if has_steps else "")
     sections = "\n\n".join(RENDER[k](d) for k, d in r["sections"])
     body = f'''    <section class="page-hero">
       <div class="container">

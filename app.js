@@ -364,3 +364,33 @@ if (finePointer && !reduceMotion) {
     });
   }
 }
+
+/* ---------- Email gate (free guides) ---------- */
+document.querySelectorAll('[data-gate]').forEach(form => {
+  const input = form.querySelector('input[type=email]');
+  const btn = form.querySelector('button[type=submit]');
+  const msg = form.querySelector('.gate-msg');
+  const say = (t, bad) => { msg.textContent = t; msg.classList.toggle('is-bad', !!bad); };
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const email = input.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { say('Please type a valid email.', true); input.focus(); return; }
+    const data = { email, resource: form.dataset.resource, link: form.dataset.link,
+                   page: location.href.split('#')[0], date: new Date().toISOString() };
+    const qs = new URLSearchParams(data).toString();
+    btn.disabled = true;
+    say('Sending…');
+    // Apps Script web apps do not send CORS headers, so this is fire-and-forget (no-cors).
+    // The fields go in both the URL (e.parameter) and the body (e.postData).
+    const sends = form.dataset.endpoints.split(' ').filter(Boolean).map(url =>
+      fetch(url + '?' + qs, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(data) }));
+    const results = await Promise.allSettled(sends);
+    if (results.some(r => r.status === 'fulfilled')) {
+      say('Done! Check your inbox at ' + email + '. It can take a minute, so look in Promotions or Spam too.');
+      input.value = '';
+    } else {
+      say('Something went wrong. Please try again in a moment.', true);
+    }
+    btn.disabled = false;
+  });
+});
