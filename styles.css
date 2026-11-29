@@ -878,3 +878,125 @@ ul, ol { list-style: none; }
   .h-h1-sub { font-size: 20px; }
 }
 @media (max-width: 560px) { .sc-note { left: auto; right: 0; bottom: 6px; width: 130px; } .sc-before { height: 400px; } }
+
+/* =============================================
+   PHONE SIZES (2026-11-29): smaller type, tighter spacing, more per screen
+   ============================================= */
+@media (max-width: 560px) {
+  .h-hero { padding: 96px 0 36px; }
+  .h-section { padding: 44px 0; }
+  .h-logos { padding-bottom: 40px; }
+  .h-eyebrow { font-size: .8rem; padding: 6px 12px; margin-bottom: 14px; }
+  .h-h1 { font-size: 27px; line-height: 1.12; margin-bottom: 12px; }
+  .h-h1-sub { font-size: 17px; margin: -4px 0 10px; }
+  .h-lead { font-size: 15.5px; line-height: 1.55; margin-bottom: 18px; }
+  .h-what { gap: 8px; margin: -6px 0 18px; }
+  .h-what li { font-size: 14.5px; }
+  .h-what .tick { flex-basis: 20px; height: 20px; font-size: .65rem; }
+  .h-hero .btn, .h-section .btn { min-height: 46px; padding: 11px 18px; font-size: .95rem; }
+  .h-actions { gap: 8px; }
+  .h-special { font-size: 14px; padding: 8px 12px 8px 8px; margin-top: 14px; }
+  .h-special-tag { width: 26px; height: 26px; }
+  .h-trust { margin-top: 24px; padding: 12px 14px; font-size: 14px; }
+  .h-h2 { font-size: 22px; margin-bottom: 18px; }
+  .h-sub { font-size: 15px; margin: -10px 0 18px; }
+  .h-note { font-size: 15px; margin-top: 18px; }
+  .h-h2-sm { font-size: .95rem; margin-bottom: 12px; }
+
+  /* 3D scene: smaller */
+  .sc-before { height: 330px; }
+  .sc-card { font-size: 11px; border-radius: 12px; }
+  .sc-chat p { margin: 5px 8px; padding: 5px 8px; }
+  .sc-excel { top: 150px; }
+  .sc-grid i { height: 20px; padding: 3px 5px; }
+  .sc-note { width: 116px; padding: 9px 10px; font-size: 11px; bottom: 0; }
+  .sc-app { font-size: 12px; }
+  .sa-row, .sa-head, .sa-kpi { padding: 8px 10px; }
+  .sc-label { font-size: 12px; }
+
+  /* problems, services */
+  .pain { padding: 14px 16px; gap: 12px; }
+  .pain-ico { width: 40px; height: 40px; }
+  .pain-ico svg { width: 19px; height: 19px; }
+  .pain p { font-size: 15px; }
+  .pain-grid { gap: 10px; }
+  .flow3 { gap: 8px; margin-bottom: 18px; }
+  .flow3 li { padding: 10px 12px; font-size: 14.5px; }
+  .flow3 span { flex-basis: 26px; height: 26px; font-size: .85rem; }
+  .way { padding: 20px 18px; border-radius: var(--r-lg); }
+  .way h3 { font-size: 21px; }
+  .way-kicker { font-size: .75rem; }
+  .way-for { font-size: 15px; margin-bottom: 14px; }
+  .way ul { gap: 9px; margin-bottom: 20px; }
+  .way li { font-size: 15px; }
+  .way .tick, .feat .tick { flex-basis: 22px; height: 22px; font-size: .7rem; }
+
+  /* pricing cards */
+  .price-cards { gap: 12px; }
+  .price-card { padding: 18px 16px; border-radius: var(--r-lg); }
+  .price-card h3 { font-size: 19px; }
+  .price-card .pc-price { font-size: 22px; }
+  .price-card dl { margin: 12px 0 16px; gap: 6px; }
+  .price-card dt { font-size: .8rem; }
+  .price-card dd { font-size: 15px; }
+
+  /* calculator */
+  .calc { gap: 16px; }
+  .calc-row { font-size: 15px; }
+  .calc-row output { font-size: 19px; }
+  .calc-row input[type=range] { height: 26px; }
+  .calc-salary input { height: 46px; font-size: 15px; }
+  .calc-result { padding: 20px 16px; border-radius: var(--r-lg); }
+  .calc-k { font-size: 15px; }
+  .calc-big { font-size: 20px; }
+  .calc-big strong { font-size: 44px; }
+  .calc-feel { padding: 12px; gap: 6px; margin-top: 12px; }
+  .calc-feel li { font-size: 14px; }
+  .calc-note { font-size: 13.5px; margin: 12px 0 16px; padding: 8px 10px; }
+
+  /* steps */
+  .steps3 { gap: 10px; }
+  .steps3 li { padding: 18px 16px; }
+  .s3-n { width: 34px; height: 34px; font-size: 16px; margin-bottom: 12px; }
+  .steps3 h3 { font-size: 18px; }
+  .steps3 p { font-size: 15px; }
+  .s3-me img { width: 52px; height: 52px; }
+  .s3-me strong { font-size: 18px; }
+  .steps3-cta { margin-top: 20px; }
+
+  /* older sections lower on the page */
+  .section { padding-top: 48px; padding-bottom: 48px; }
+  .sec-head { gap: 12px; margin-bottom: 24px; }
+  .sec-head h2, .who-title { font-size: 22px; }
+  .sec-head p { font-size: 15px; }
+  .use h3 { font-size: 1.02rem; }
+  .use p { font-size: .9rem; }
+  .cta h2 { font-size: 1.9rem; }
+
+  /* logistics page */
+  .crumbs { padding-top: 88px; font-size: .85rem; }
+  .feat { padding: 16px; }
+  .feat h3 { font-size: 16.5px; }
+  .feat p { font-size: 14.5px; }
+  .price-box-list li { font-size: 15px; }
+  .ai-later, .talk { padding: 20px 16px; }
+  .qa summary { font-size: 16px; }
+  .qa p { font-size: 15px; }
+  .qa details { padding: 14px 16px; }
+}
+@media (max-width: 560px) {
+  .who-grid { grid-template-columns: 1fr 1fr; }
+  .who-card { padding: 16px 14px; }
+  .who-ico { width: 36px; height: 36px; border-radius: 10px; margin-bottom: 12px; }
+  .who-ico svg { width: 18px; height: 18px; }
+  .who-card h4 { font-size: 1rem; margin-bottom: 4px; }
+  .who-card p { font-size: .84rem; line-height: 1.45; }
+  .post-card { padding: 20px 18px; }
+  .post-card h3, .post-card.featured h3 { font-size: 1.12rem; margin-bottom: 8px; }
+  .post-card p { font-size: .9rem; margin-bottom: 14px; }
+  .faq-item summary { font-size: 1rem; padding-top: 16px; padding-bottom: 16px; }
+  .faq-a p { font-size: .92rem; }
+  .cta { padding: 64px 0 56px; }
+  .cta p { font-size: 1rem; }
+}
+@media (max-width: 560px) { .sc-before { margin-bottom: 22px; } .sc-label { bottom: -30px; } }

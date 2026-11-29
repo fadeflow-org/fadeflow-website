@@ -1,0 +1,39 @@
+<!doctype html>
+<!-- Source for og-image.jpg (1200x630). Render: bun render.ts --in tools/og-image.html --out og-image.png --still -->
+<html lang="en" data-width="1200" data-height="630">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body { position: relative; background: #FCFCF8; font-family: Inter, system-ui, sans-serif; color: #21211E; -webkit-font-smoothing: antialiased; }
+  .glow { position: absolute; right: -120px; top: -160px; width: 620px; height: 620px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,197,51,.42), transparent); }
+  .dots { position: absolute; inset: 0; background-image: radial-gradient(rgba(33,33,30,.16) 1.2px, transparent 1.5px); background-size: 24px 24px;
+    mask-image: radial-gradient(ellipse at 78% 40%, #000, transparent 70%); }
+  .pad { position: absolute; inset: 0; padding: 64px 72px; display: flex; flex-direction: column; }
+  .brand { display: flex; align-items: center; gap: 14px; font-size: 30px; font-weight: 800; letter-spacing: -0.02em; }
+  .brand svg { width: 46px; height: 52px; }
+  h1 { margin-top: 64px; max-width: 760px; font-size: 76px; font-weight: 800; line-height: 1.02; letter-spacing: -0.045em; }
+  .sub { margin-top: 22px; font-size: 30px; font-weight: 700; color: #0D7B63; letter-spacing: -0.015em; }
+  .chips { margin-top: auto; display: flex; gap: 12px; }
+  .chip { padding: 10px 18px; border-radius: 999px; border: 2px solid #ECECE6; background: #fff; font-size: 21px; font-weight: 600; }
+  .chip.y { background: #FFF6DC; border-color: #FFE19A; }
+  .mark { position: absolute; right: 80px; top: 170px; width: 250px; height: 280px; }
+  .url { position: absolute; right: 72px; bottom: 64px; padding: 12px 22px; border-radius: 16px; background: #21211E; color: #FFC533; font: 700 24px ui-monospace, Menlo, monospace; }
+</style>
+</head>
+<body>
+  <div class="glow"></div><div class="dots"></div>
+  <svg class="mark" viewBox="372 282 452 506" aria-hidden="true"><g fill="#0D7B63"><rect x="390" y="297" width="418" height="147" rx="73.5"/><path d="M456 469H638C678 469 710 499 710 536S678 604 638 604H535V696C535 738 502 772 460 772S385 738 385 696V540C385 501 416 469 456 469Z"/></g><circle cx="463.5" cy="371" r="61.5" fill="#FFC533"/></svg>
+  <div class="pad">
+    <div class="brand"><svg viewBox="372 282 452 506" aria-hidden="true"><g fill="#0D7B63"><rect x="390" y="297" width="418" height="147" rx="73.5"/><path d="M456 469H638C678 469 710 499 710 536S678 604 638 604H535V696C535 738 502 772 460 772S385 738 385 696V540C385 501 416 469 456 469Z"/></g><circle cx="463.5" cy="371" r="61.5" fill="#FFC533"/></svg>FadeFlow</div>
+    <h1>We take the manual hours out of your office</h1>
+    <p class="sub">We digitalise UAE businesses with software &amp; AI</p>
+    <div class="chips"><span class="chip">AI automation</span><span class="chip">Free workflow review</span><span class="chip y">Transport &amp; logistics package</span></div>
+  </div>
+  <span class="url">fadeflow.in</span>
+</body>
+</html>
