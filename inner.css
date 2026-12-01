@@ -377,3 +377,15 @@
   .gate-card { grid-template-columns: minmax(0, 1fr); padding: 26px 20px; gap: 24px; }
   .gate-form { padding: 20px; }
 }
+
+/* AI photo keywords page (resources/ai-photo-transformation-prompts.html) */
+.look-key { display: inline-block; align-self: flex-start; margin: 2px 0 2px; padding: 6px 12px; border-radius: 10px; background: var(--yellow-soft, #FFF6DC); border: 1px solid #FFE19A;
+  font-family: ui-monospace, "JetBrains Mono", Menlo, monospace; font-size: .95rem; font-weight: 700; color: var(--ink); }
+.look-prompt { font-size: .9rem; line-height: 1.55; color: var(--muted); }
+.look-btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+.look-btns .copy-btn { flex: 1 1 auto; justify-content: center; }
+.copy-btn.light.copy-full { background: transparent; color: var(--ink); border: 1px solid var(--line-strong); }
+.photo-note { padding: 28px 30px; border-radius: var(--r-lg); background: var(--green-soft); border: 1px solid var(--green-line, #C6E3D9); }
+.photo-note h2 { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 10px; }
+.photo-note p { font-size: 1rem; line-height: 1.6; color: var(--ink); }
+.photo-note p + p { margin-top: 10px; }
