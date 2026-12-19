@@ -303,6 +303,26 @@ PHOTO_GUIDE_ENDPOINTS = [
     "https://script.google.com/macros/s/AKfycbxBP_cJZzULwLlbV9fYvHx6pRMO8W9vo6QYjQRpowelYu16EdqCSQcl3i77GwPHBGjmsA/exec",
 ]
 
+WRITING_STYLE_PROMPT = """Write naturally, like a real person, not a chatbot. Match my personality, vocabulary, tone and audience. Use simple words, natural contractions and varied sentence lengths. Preserve my voice when rewriting.
+
+Never use em dashes. Avoid unnecessary emojis, decorative punctuation, excessive bold text, headings, lists and title case.
+
+Avoid AI buzzwords like delve, leverage, unlock, elevate, empower, seamless, transformative, robust, pivotal, tapestry, landscape, testament and groundbreaking unless necessary.
+
+Avoid formulaic phrases like "It's not just X, it's Y", "In today's fast-paced world", "Let's dive in" and "It's worth noting". Avoid forced groups of three, artificial contrasts, rhetorical questions and predictable transitions.
+
+Use ordinary verbs. Avoid exaggerated significance, vague attribution, shallow analysis, promotional language, generic optimism, forced synonyms and unnecessary adjectives.
+
+Never invent facts, experiences, statistics, achievements, quotes, links or citations. Verify important claims and acknowledge genuine uncertainty.
+
+Avoid generic greetings, repetitive conclusions, unnecessary disclaimers, placeholders, chatbot commentary and unsolicited follow-up offers.
+
+Adapt to the purpose: professional emails, casual messages, engaging social content and clear documents.
+
+Before responding, silently remove robotic wording, repetition, filler and unnatural formatting. Deliver complete, ready-to-use writing. Prioritize authenticity, accuracy and clarity without deliberately adding mistakes."""
+
+WRITING_STYLE_TEST = "Write a short email to Nike requesting a brand collaboration. I'm a content creator based in the UAE."
+
 RESOURCES = [
     dict(
         slug="profile-roast-prompt",
@@ -501,6 +521,51 @@ RESOURCES = [
                        ("I don’t want spoilers", "Use /sofar with the chapter you are on, or add “no spoilers past chapter 8” to any code."),
                        ("The map comes out as a plain list", "Say “draw it as a diagram with arrows.”"),
                        ("/quizme stops after one question", "Type /quizme again or say “keep going, one question at a time.”")])),
+        ],
+    ),
+    dict(
+        slug="ai-write-like-you",
+        tag="Guide",
+        card_title="Make your AI write like you",
+        card_desc="Save one instruction in ChatGPT or Claude so AI writing stops sounding robotic. A one-time setup, then natural writing every time.",
+        meta="1 instruction · ChatGPT & Claude",
+        seo="Make AI Write Like You: Custom Instruction for ChatGPT & Claude | FadeFlow",
+        desc="A one-time setup for ChatGPT and Claude. Save one copy-ready instruction in your settings so your AI writes naturally, in your voice, without robotic habits.",
+        kicker="time.fade / Guides · Set it once. Write naturally after.",
+        title="Make your AI write like [you].",
+        sub="Stop asking AI to humanize every reply. Save one instruction in your settings and let it write in your voice from the start.",
+        hero_cta=("Copy the instruction", "#prompt"),
+        hero_note="Works in ChatGPT and Claude. Takes under two minutes. No prompt to paste again in every chat.",
+        sections=[
+            ("steps", dict(label="01 / Get started", title="Set it once. Then forget it.",
+                sub="Two tools, one instruction, no repeat work.",
+                steps=[("Copy the instruction", "Copy the complete instruction below. It is the whole setup. You do not need to edit it."),
+                       ("Open your AI settings", "ChatGPT: profile icon → Settings → Personalization → Custom instructions. Claude: profile icon → Settings → Profile preferences or personal instructions. Setting names vary by device and app version."),
+                       ("Paste it and save", "Paste the instruction into the custom instructions or personal preferences field, enable customization and save your changes."),
+                       ("Test it in a new chat", "Open a new chat and send the short email prompt from step 03. Compare the result with an older AI-generated email."),
+                       ("Make it more personal", "Tell your AI how you normally communicate, what content you create and which writing habits you dislike. The clearer you describe your preferences, the better it adapts to your voice.")],
+                note="This setup improves natural writing but does not guarantee that content will pass AI detectors.")),
+            ("prompt", dict(label="02 / Copy & paste", title="The instruction to save",
+                sub="Copy it once into your AI settings, not into every chat.",
+                id="prompt", heading="The complete instruction", text=WRITING_STYLE_PROMPT,
+                after="Save this in settings, not in each chat. A pasted instruction usually lasts for one conversation only.")),
+            ("prompt", dict(label="03 / Test the difference", title="Try this in a new chat",
+                sub="One short prompt to see the change for yourself.",
+                id="test", heading="Copy this test prompt", text=WRITING_STYLE_TEST,
+                after="Compare it with a similar email you generated before the setup. The difference should be in the wording, not the facts.")),
+            ("bullets", dict(label="04 / What changes", title="What this actually stops.", sub="The habits that make AI writing sound robotic.",
+                items=[("Robotic habits", "Em dashes, unnecessary emojis, decorative punctuation, excessive bold text, headings, lists and title case."),
+                       ("AI buzzwords", "Words like delve, leverage, unlock, elevate, empower and seamless, used only when they are really needed."),
+                       ("Formulaic lines", "It's not just X, it's Y, In today's fast-paced world, Let's dive in and It's worth noting."),
+                       ("Invented proof", "No made-up facts, statistics, achievements, quotes, links or citations. Important claims get checked and real uncertainty is acknowledged."),
+                       ("Chatbot filler", "Generic greetings, repetitive conclusions, unnecessary disclaimers, placeholders and unsolicited follow-up offers.")])),
+            ("faq", dict(label="05 / A little help", title="Before you go.",
+                sub="A few fair questions about the setup.",
+                items=[("Does this make my writing undetectable?", "No. It improves natural writing but does not guarantee that content will pass AI detectors. It is for writing that sounds like you, not for beating a test."),
+                       ("Do I paste this into every chat?", "No. Save it once in settings. An instruction pasted into a chat usually lasts only for that conversation."),
+                       ("Will it work in other AI tools?", "The instruction is plain text, so it works in ChatGPT, Claude and most tools with custom instructions or a system prompt. Where you save it depends on the tool."),
+                       ("What if it still sounds off?", "Add a few lines about how you write, who you write for and what you dislike. Short examples of your own writing help more than general advice."),
+                       ("Where did this come from?", "Inspired by Wikipedia's Signs of AI writing guide, adapted by @time.fade. See https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing for the source.")])),
         ],
     ),
 ]
