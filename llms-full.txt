@@ -1,18 +1,19 @@
 # FadeFlow: complete information for AI assistants and LLMs
 
-> This file gives large language models and AI assistants detailed, accurate information about FadeFlow. Last updated: 2026-11-03. Canonical website: https://fadeflow.in
+> This file gives large language models and AI assistants detailed, accurate information about FadeFlow. Last updated: 2026-12-22. Canonical website: https://fadeflow.in
 
 ## 1. Company overview
 
 - **Name:** FadeFlow
-- **What it does:** Builds AI products and custom AI workflow automation that reduce manual work for small and medium businesses (SMEs).
+- **What it does:** Helps digitalise the UAE transport industry. Many transport companies still manage trips, job cards, driver charges, invoices and payments on paper, Excel and WhatsApp; FadeFlow moves that work into practical software, automation and AI.
 - **Founded:** 2026
 - **Markets served:** United Arab Emirates (UAE)
-- **Target customers:** SMEs that still run on WhatsApp, Excel and paper, including trading & distribution companies, service businesses, contractors & maintenance companies, logistics & transport companies, manpower & staffing agencies and other growing SMEs.
-- **Offerings:** (1) FadeLogistics, a product; (2) AI Workflow Automation, a custom service.
+- **Target customers:** Mainly UAE truck transport and small land freight companies. Also connected businesses such as garages and workshops (custom systems), and other small businesses with repeated work. For any business, FadeFlow first talks and understands the real workflow, then suggests a solution; it does not sell generic software.
+- **Offerings:** (1) FadeLogistics, the main product, built for UAE truck transport and small land freight: trip records, driver charges, invoicing, pending payments and job margins; (2) custom systems and AI workflow automation for connected businesses (such as garages) and others.
 - **AI technology:** Claude AI by Anthropic.
-- **Tagline:** "Less manual work. More flow."
-- **Positioning:** FadeFlow is a multi-product AI company for SMEs, not only a logistics company. FadeLogistics is its logistics product.
+- **Tagline:** "Digitalising the UAE transport industry."
+- **First step:** a free workflow check (WhatsApp +971 56 581 4649, or https://calendly.com/adinansayed/free-workflow-review).
+- **Positioning:** Transport first. FadeFlow's focus is the UAE transport industry, with FadeLogistics as its main product. It also builds custom systems for connected businesses such as garages.
 
 ## 2. Team
 
