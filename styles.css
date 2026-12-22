@@ -1000,3 +1000,9 @@ ul, ol { list-style: none; }
   .cta p { font-size: 1rem; }
 }
 @media (max-width: 560px) { .sc-before { margin-bottom: 22px; } .sc-label { bottom: -30px; } }
+
+
+/* transport-first homepage (2026-12-22) */
+.h-cta-note { margin-top: 14px; font-size: 15px; color: var(--muted); max-width: 52ch; }
+.h-sub { max-width: 68ch; }
+#fadelogistics .way-kicker { margin-bottom: 14px; }

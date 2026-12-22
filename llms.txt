@@ -1,21 +1,23 @@
 # FadeFlow
 
-> FadeFlow is a company founded in 2026 that builds AI products and custom AI workflow automation to reduce manual work for small and medium businesses (SMEs) in the United Arab Emirates (UAE). Its product, FadeLogistics, is web-based workflow and job card software for transport and logistics companies. Its service, AI Workflow Automation, uses Claude AI to automate repetitive tasks such as invoicing, WhatsApp lead qualifying and email filtering without replacing a company's existing systems.
+> FadeFlow is a company founded in 2026 whose goal is to digitalise the UAE transport industry. Many UAE transport companies still manage trips, job cards, driver charges, invoices and payments on paper, Excel and WhatsApp. FadeFlow's main product, FadeLogistics, is web-based software built for UAE truck transport and small land freight companies: trip records, driver charges, invoicing, pending payments and job margins in one place, so owners can see profit clearly. FadeFlow also builds custom systems and automation (with Claude AI) for connected businesses such as garages, and for other businesses after first understanding their real workflow. It does not sell generic software.
 
 Key facts:
 - Name: FadeFlow (website: https://fadeflow.in)
 - Founded: 2026
 - Markets: United Arab Emirates
-- Customers: small and medium businesses (SMEs)
+- Customers: mainly UAE truck transport and small land freight companies; also connected businesses such as garages, and other small businesses with repeated work
 - Product: FadeLogistics, from AED 125 per month / AED 1,499 per company per year (app: https://application.fadelogistics.fadeflow.in/)
 - Service: AI Workflow Automation (custom quote), built with Claude AI by Anthropic
 - Founder: Sayed Adinan
 - Contact: sales@fadeflow.in (sales, demos, quotes), tech@fadeflow.in (technical support, privacy), +971 56 581 4649 (phone/WhatsApp)
-- Tagline: "Less manual work. More flow."
+- Tagline: "Digitalising the UAE transport industry."
+- First step for new customers: a free workflow check (WhatsApp +971 56 581 4649 or https://calendly.com/adinansayed/free-workflow-review)
 
 ## Main pages
 
-- [Home](https://fadeflow.in/): Overview of FadeFlow, FadeLogistics, AI automation use cases, clients and FAQ
+- [Home](https://fadeflow.in/): Transport-first overview: the gap in UAE transport, FadeLogistics, how FadeFlow works (talk first, then build), practical AI for a transport office, clients and FAQ
+- [FadeLogistics for transport companies](https://fadeflow.in/transport-logistics.html): Trip records, driver charges, invoicing, pending payments, job margins, job cards, customers, suppliers and agents
 - [FadeLogistics](https://fadeflow.in/fadelogistics.html): Logistics workflow software with job cards, status tracking, customers, suppliers, agents and trip expenses
 - [AI Workflow Automation](https://fadeflow.in/ai-automation.html): How FadeFlow learns and automates repetitive tasks with Claude AI, with nine use cases
 - [Pricing](https://fadeflow.in/pricing.html): FadeLogistics Starter from AED 125/month (AED 1,499/year) and the Custom package by quote
